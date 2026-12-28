@@ -18,7 +18,7 @@ The downloadable CV PDF contains the same contact details. Not published: client
 
 ## Push status
 
-HUTANG PUSH GIT / menunggu perintah Tuan: local commits on `main` and the `gh-pages` update are not pushed to `origin` yet. The public GitHub Pages URL still serves the older version until those branches are pushed.
+Synced with `origin`: `main` and `gh-pages` are pushed. Public GitHub Pages serves the latest portfolio.
 
 ## Local preview
 
