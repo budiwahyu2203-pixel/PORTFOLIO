@@ -8,13 +8,17 @@ Static corporate portfolio for Wahyu Budiyono. Bilingual English and Indonesian.
 - `styles.css` - corporate layout and responsive styles
 - `script.js` - language toggle
 - `.nojekyll` - disables Jekyll processing on GitHub Pages
-- `assets/CV-Wahyu-Budiyono-2026.pdf` - downloadable CV
+- `assets/CV-Wahyu-Budiyono-2026.pdf` - downloadable CV (aligned with the ATS CV)
 
 ## Privacy
 
-Published contact details: `Wahyubudi38588@gmail.com`, phone `0882005470145`, LinkedIn profile, location, and the five reference contacts with their phone numbers.
+Published contact details: `wahyubudiyono26@gmail.com`, phone `0882005470145`, LinkedIn profile, and location. References are available upon request and are not published on the page.
 
-The downloadable CV PDF contains the same details. Not published: client data, trading methods, performance claims, and investment advice.
+The downloadable CV PDF contains the same contact details. Not published: client data, trading methods, performance claims, and investment advice.
+
+## Push status
+
+Synced with `origin`: `main` and `gh-pages` are pushed. Public GitHub Pages serves the latest portfolio.
 
 ## Local preview
 
