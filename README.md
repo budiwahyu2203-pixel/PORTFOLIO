@@ -5,6 +5,7 @@ Static corporate portfolio for Wahyu Budiyono. Bilingual English and Indonesian.
 ## Files
 
 - `index.html` - page structure and bilingual copy
+- `ai-workflow-review.html` - non-confidential AI workflow review and research sample
 - `styles.css` - corporate layout and responsive styles
 - `script.js` - language toggle
 - `.nojekyll` - disables Jekyll processing on GitHub Pages
