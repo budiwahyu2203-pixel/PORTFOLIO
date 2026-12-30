@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Workflow Review Sample | Wahyu Budiyono</title>
+  <meta name="description" content="A non-confidential sample of AI-assisted review and research workflow: scope, evidence check, adversarial review, and fail-closed verdict.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Back to portfolio">WB</a>
+    <nav class="nav" aria-label="Sample navigation">
+      <a href="index.html">Portfolio</a>
+      <a href="#workflow">Workflow</a>
+      <a href="#examples">Examples</a>
+      <a href="#practice">Practice</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <p class="eyebrow">AI WORKFLOW · REVIEW AND RESEARCH SAMPLE</p>
+        <h1>AI-Assisted Review Workflow</h1>
+        <p class="hero-copy">This page is a short, non-confidential example of how I run an AI-assisted review and research workflow: assign clear roles, require evidence, let a second model challenge the draft, and stop with a HOLD verdict when the evidence is not ready.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#examples">See examples</a>
+          <a class="btn secondary" href="index.html">Back to portfolio</a>
+        </div>
+        <div class="badges" aria-label="Sample highlights">
+          <span>Evidence first</span>
+          <span>Adversarial review</span>
+          <span>Fail-closed verdict</span>
+          <span>Human decision</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="workflow">
+      <div class="section-head">
+        <span class="section-no">01</span>
+        <h2>How the workflow runs</h2>
+      </div>
+      <p class="section-intro">I work through a short command-line and document workflow. Each model has a scoped role, a written output contract, and a pass condition that can fail.</p>
+      <div class="grid">
+        <article class="card">
+          <h3>1. Scope and rules</h3>
+          <p>Before any model runs, I define the question, allowed sources, out-of-scope items, and a clear done condition. Unknown or missing evidence is written as an open item, not filled with a guess.</p>
+        </article>
+        <article class="card">
+          <h3>2. Draft and research</h3>
+          <p>A primary model gathers claims and evidence, records source links and dates, and separates facts from inferences. Unsupported numbers are flagged as insufficient data.</p>
+        </article>
+        <article class="card">
+          <h3>3. Adversarial review</h3>
+          <p>A separate reviewer checks for overclaims, missing sources, vague wording, and contradictions. It is allowed to return HOLD, not only PASS, and it explains each objection.</p>
+        </article>
+        <article class="card">
+          <h3>4. Judge, gate, and human decision</h3>
+          <p>A final check compares the draft against the rules. Only a human approves any change to a document, CV, or public page. When a stage fails, the run stops and records the failed slot instead of showing a false pass.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="examples">
+      <div class="section-head">
+        <span class="section-no">02</span>
+        <h2>Examples from real runs</h2>
+      </div>
+
+      <article class="research-card">
+        <span class="tag">EXAMPLE 1 · DOCUMENT REVIEW AND EXTERNAL RESEARCH</span>
+        <h3>Job-application package reviewed against official sources</h3>
+        <p><strong>Task:</strong> review a draft CV and application recommendations against official immigration and job-board sources (for example, job ads, immigration rules, and food-safety references), and check whether the wording was supportable.</p>
+        <p><strong>What the review found:</strong> the draft used weak claims such as "ensured compliance" with a standard, broad "proficient in" system claims, and an unverified years-of-experience figure. It also relied on a certification without checking the issuer and status. The reviewer also noted that the source links had not been saved in the run record, so some conclusions were not yet auditable.</p>
+        <p><strong>Result:</strong> final verdict <strong>HOLD</strong>, not PASS. I received a short list of safe corrections, a list of claims to verify, and a list of missing evidence. The document was not published or sent until those items were resolved.</p>
+      </article>
+
+      <article class="research-card">
+        <span class="tag">EXAMPLE 2 · AI CONFIGURATION AUDIT</span>
+        <h3>Audit of a multi-agent configuration</h3>
+        <p><strong>Task:</strong> audit a multi-agent setup of more than 50 agents for consistency: agent list, routing rules, backup models, active links, and documentation counts.</p>
+        <p><strong>What the adversarial review found:</strong> some "backup" agents used the same model and provider as the primary, so the fallback was not a real fallback. It also found orphan entries that were not routed, a rebuild script that did not recreate the full setup, and documentation that claimed 58 agents while the live count was different.</p>
+        <p><strong>Result:</strong> verdict <strong>HOLD</strong> with three blockers. After the fixes, the setup was re-checked from scratch; the final re-check confirmed the corrected count and showed no broken links. That sequence — check, challenge, hold, fix, re-check — is the standard I use for review work.</p>
+      </article>
+
+      <article class="research-card">
+        <span class="tag">EXAMPLE 3 · MARKET RESEARCH SYNTHESIS</span>
+        <h3>Overseas work research with source notes</h3>
+        <p><strong>Task:</strong> build a decision brief on work routes across several countries, using government and job-board sources.</p>
+        <p><strong>Method:</strong> collect requirements, salary ranges, costs, and application portals with source links and dates; mark anything uncertain as uncertain; keep personal assumptions separate from facts.</p>
+        <p><strong>Result:</strong> a structured note per country that helped decide where applying made sense and where it did not. No source link, no claim.</p>
+      </article>
+
+      <div class="disclaimer">These are short non-confidential summaries of internal workflow runs. Personal details, employer names, client data, and source documents are not included.</div>
+    </section>
+
+    <section class="section" id="practice">
+      <div class="section-head">
+        <span class="section-no">03</span>
+        <h2>What I keep as practice</h2>
+      </div>
+      <ul class="plain-list">
+        <li><strong>Short notes and change logs:</strong> every correction has a reason and a clear before/after.</li>
+        <li><strong>Fact, inference, and insufficient data are kept apart:</strong> I do not turn a guess into an answer.</li>
+        <li><strong>Adversarial review before delivery:</strong> a second pass looks for overclaims, missing evidence, and unclear wording.</li>
+        <li><strong>Privacy first:</strong> personal and confidential details are removed before sharing any example.</li>
+        <li><strong>Human in the loop:</strong> the model drafts and checks; the person decides and signs off.</li>
+      </ul>
+      <div class="panel compact">
+        <h3>Availability</h3>
+        <p>I am available for at least four hours of overlap with 9 a.m. to 5 p.m. U.S. Eastern Time, Monday to Friday (evening in Bali, UTC+8).</p>
+        <p><a class="btn secondary" href="index.html">Back to portfolio</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Wahyu Budiyono. All examples are human-reviewed and contain no confidential data.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
